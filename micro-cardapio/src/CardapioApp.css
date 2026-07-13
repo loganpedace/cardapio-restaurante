@@ -1,0 +1,46 @@
+.cardapio-app {
+  font-family: system-ui, sans-serif;
+  padding: 16px;
+}
+
+.cardapio-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.prato-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  background: #fff;
+}
+
+.prato-card h3 {
+  margin: 0 0 8px;
+}
+
+.prato-rodape {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.prato-preco {
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.prato-card button {
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.prato-card button:hover {
+  background: #256428;
+}

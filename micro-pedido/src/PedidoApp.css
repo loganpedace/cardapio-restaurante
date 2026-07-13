@@ -1,0 +1,31 @@
+.pedido-app {
+  font-family: system-ui, sans-serif;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fafafa;
+  min-width: 260px;
+}
+
+.pedido-vazio {
+  color: #777;
+}
+
+.pedido-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px;
+}
+
+.item-pedido {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.pedido-total {
+  display: block;
+  text-align: right;
+  color: #2e7d32;
+}
